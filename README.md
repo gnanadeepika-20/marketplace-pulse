@@ -314,3 +314,33 @@
 
 **To demonstrate practical data engineering skills by building a complete data processing workflow involving distributed processing, data quality checks, orchestration, cloud warehousing, and business intelligence.**
 
+
+
+
+
+**## Project Screenshots**
+
+
+
+**### Airflow Pipeline Orchestration**
+
+
+
+**The following screenshot shows the Marketplace Pulse Airflow DAG and its task execution.**
+
+
+
+**!\[Airflow Pipeline](screenshots/airflow\_pipeline.png)**
+
+
+
+**### Looker Studio Analytics Dashboard**
+
+
+
+**The dashboard visualizes order trends, delivery performance, regional analysis, seller performance, and customer segmentation.**
+
+
+
+**!\[Looker Studio Dashboard](screenshots/looker-dashboard.png)**
+

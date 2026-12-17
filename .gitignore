@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.json
+!package.json
+
+# Airflow
+airflow/docker/logs/
+airflow/docker/config/
+airflow/docker/airflow.db
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local data and generated outputs
+data/raw/
+data/silver/
+data/gold/
+
+# IDE
+.vscode/
+.idea/
